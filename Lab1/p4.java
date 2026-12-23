@@ -40,14 +40,14 @@ public class p4{
         {
             grade="D";
         }
-        else (average>0&&average<30)
+        else
         {
             grade="F";
         }
         System.out.println("Name : "+name);
         System.out.println("Rollno : "+ rollno);
         System.out.println("Average : "+average);
-        System.out.println("Grade : "+grade );
+        System.out.println("Grade : "+ grade );
         
     }
 }
